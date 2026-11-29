@@ -1,5 +1,19 @@
 export const episodes = [
   {
+    "id": "1312600",
+    "title": "The untold story of Stephen Hawking\u2019s life, love and scientific legacy",
+    "img": "https://static.scientificamerican.com/dam/asset/65cdc86f-ae95-42d9-9296-812ed171a713/2611_SQ_WED_HAWKING.png?m=1795552808.416",
+    "url": "https://www.scientificamerican.com/podcast/episode/a-new-biography-reveals-the-private-life-of-stephen-hawking/",
+    "audio": "https://traffic.megaphone.fm/SAM4702519430.mp3"
+  },
+  {
+    "id": "1312589",
+    "title": "Voyager hits a milestone as Starship and BepiColombo make history",
+    "img": "https://static.scientificamerican.com/dam/asset/2002d7e7-7137-4947-b20e-4c819c2c9264/2611_SQ_MON_NOV_23.png?m=1795208849.8",
+    "url": "https://www.scientificamerican.com/podcast/episode/voyager-1-spacex-starship-and-bepicolombo-mark-major-space-milestones/",
+    "audio": "https://traffic.megaphone.fm/SAM7361080728.mp3"
+  },
+  {
     "id": "1312574",
     "title": "The opera-singing lemurs of Madagascar",
     "img": "https://static.scientificamerican.com/dam/asset/aea678bb-3f72-4439-8897-4a763c1c2cd9/2611_SQ_FRI_LEMURS-1.png?m=1795123238.482",
@@ -4887,6 +4901,8 @@ export const episodes = [
   }
 ];
 export const episodeIds = [
+  "1312600",
+  "1312589",
   "1312574",
   "1312553",
   "1312525",
