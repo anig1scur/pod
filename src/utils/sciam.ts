@@ -1,5 +1,19 @@
 export const episodes = [
   {
+    "id": "1312638",
+    "title": "The forgotten part of estate planning: Your digital legacy",
+    "img": "https://static.scientificamerican.com/dam/asset/412936c5-8953-4fab-8032-09821611c8a7/2612_SQ_FRI_ONLINE_DEATH-1.png?m=1796331333.354",
+    "url": "https://www.scientificamerican.com/podcast/episode/why-you-need-a-plan-for-your-digital-afterlife/",
+    "audio": "https://traffic.megaphone.fm/SAM1088282872.mp3"
+  },
+  {
+    "id": "1312627",
+    "title": "The physicist Marvel calls to help build its cinematic universe",
+    "img": "https://static.scientificamerican.com/dam/asset/ccc6673e-4ba0-488b-870a-4572eeba498c/2612_SQ_WED_FABRICATIONS-2.png?m=1796156732.942",
+    "url": "https://www.scientificamerican.com/podcast/episode/the-physicist-marvel-calls-to-help-build-its-cinematic-universe/",
+    "audio": "https://traffic.megaphone.fm/SAM4896393853.mp3"
+  },
+  {
     "id": "1312600",
     "title": "The untold story of Stephen Hawking\u2019s life, love and scientific legacy",
     "img": "https://static.scientificamerican.com/dam/asset/65cdc86f-ae95-42d9-9296-812ed171a713/2611_SQ_WED_HAWKING.png?m=1795552808.416",
@@ -4901,6 +4915,8 @@ export const episodes = [
   }
 ];
 export const episodeIds = [
+  "1312638",
+  "1312627",
   "1312600",
   "1312589",
   "1312574",
