@@ -1,5 +1,26 @@
 export const episodes = [
   {
+    "id": "1312674",
+    "title": "Sci-fi author Zachary Mason uses short stories to imagine a future filled with artificial minds",
+    "img": "https://static.scientificamerican.com/dam/asset/1b3c7095-82f9-4bf3-94b2-0f777749d125/2612_SQ_WED_FABRICATIONS-1.png?m=1796939606.039",
+    "url": "https://www.scientificamerican.com/podcast/episode/zachary-masons-fabrications-uses-short-stories-to-explore-the-inner-lives-of-advanced-artificial-intelligence/",
+    "audio": "https://traffic.megaphone.fm/SAM1512204203.mp3"
+  },
+  {
+    "id": "1312662",
+    "title": "The environmental case for eating roadkill",
+    "img": "https://static.scientificamerican.com/dam/asset/96c8e755-6a16-4bd8-aed8-0c0e42be247e/2612_SQ_WED_ROADKILL-1.png?m=1796762494.438",
+    "url": "https://www.scientificamerican.com/podcast/episode/eating-roadkill-why-wildlife-salvage-is-growing-across-the-u-s/",
+    "audio": "https://traffic.megaphone.fm/SAM3861671157.mp3"
+  },
+  {
+    "id": "1312646",
+    "title": "Floods, flu and a big win for isolated mountain lions",
+    "img": "https://static.scientificamerican.com/dam/asset/7b18e82e-3b9a-4623-b9a9-59f4b61d2154/2612_SQ_MON_DEC_07.png?m=1796411274.897",
+    "url": "https://www.scientificamerican.com/podcast/episode/el-nino-fuels-california-flooding-as-global-temperatures-hit-record-highs/",
+    "audio": "https://traffic.megaphone.fm/SAM1141139490.mp3"
+  },
+  {
     "id": "1312638",
     "title": "The forgotten part of estate planning: Your digital legacy",
     "img": "https://static.scientificamerican.com/dam/asset/412936c5-8953-4fab-8032-09821611c8a7/2612_SQ_FRI_ONLINE_DEATH-1.png?m=1796331333.354",
@@ -4915,6 +4936,9 @@ export const episodes = [
   }
 ];
 export const episodeIds = [
+  "1312674",
+  "1312662",
+  "1312646",
   "1312638",
   "1312627",
   "1312600",
