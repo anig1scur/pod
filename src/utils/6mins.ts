@@ -7,6 +7,13 @@ export const episodes = [
     "audio": "http://downloads.bbc.co.uk/learningenglish/features/6min/le_190613_6min_phone_embarrassing_download.mp3"
   },
   {
+    "id": "261210__the_future_of_vietnams_coffee",
+    "title": "The future of Vietnam\u2019s coffee",
+    "img": "https://ichef.bbci.co.uk/images/ic/1200xn/p0prdyqy.jpg",
+    "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261210",
+    "audio": "https://downloads.bbc.co.uk/learningenglish/features/6min/261210_6_minute_english_the_future_of_vietnams_coffee_download.mp3"
+  },
+  {
     "id": "261203__is_ignoring_someone_ever_ok",
     "title": "Is ignoring someone ever OK?",
     "img": "https://ichef.bbci.co.uk/images/ic/1200xn/p0ppyfbs.jpg",
@@ -4363,6 +4370,7 @@ export const episodes = [
 ];
 export const episodeIds = [
   "le_190613__phone_embarrassing",
+  "261210__the_future_of_vietnams_coffee",
   "261203__is_ignoring_someone_ever_ok",
   "261126__is_gen_z_getting_less_intelligent_",
   "261119__are_microplastics_harming_us",
