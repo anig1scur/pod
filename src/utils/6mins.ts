@@ -7,6 +7,13 @@ export const episodes = [
     "audio": "http://downloads.bbc.co.uk/learningenglish/features/6min/le_190613_6min_phone_embarrassing_download.mp3"
   },
   {
+    "id": "261217__how_to_enjoy_winter",
+    "title": "How to enjoy winter",
+    "img": "https://ichef.bbci.co.uk/images/ic/1200xn/p0przxbs.jpg",
+    "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261217",
+    "audio": "https://downloads.bbc.co.uk/learningenglish/features/6min/261217_6_minute_english_how_to_enjoy_winter_download.mp3"
+  },
+  {
     "id": "261210__the_future_of_vietnams_coffee",
     "title": "The future of Vietnam\u2019s coffee",
     "img": "https://ichef.bbci.co.uk/images/ic/1200xn/p0prdyqy.jpg",
@@ -4370,6 +4377,7 @@ export const episodes = [
 ];
 export const episodeIds = [
   "le_190613__phone_embarrassing",
+  "261217__how_to_enjoy_winter",
   "261210__the_future_of_vietnams_coffee",
   "261203__is_ignoring_someone_ever_ok",
   "261126__is_gen_z_getting_less_intelligent_",
