@@ -1,5 +1,26 @@
 export const episodes = [
   {
+    "id": "1312703",
+    "title": "Does Elf on the Shelf normalize surveillance? Santa, smart toys and digital privacy",
+    "img": "https://static.scientificamerican.com/dam/asset/4b12083d-3e9c-44f3-add8-5f3201388d48/2612_SQ_FRI_HOLIDAY_STATE-1.png?m=1797545066.377",
+    "url": "https://www.scientificamerican.com/podcast/episode/elf-on-the-shelf-and-the-new-normal-of-childhood-under-surveillance/",
+    "audio": "https://traffic.megaphone.fm/SAM1951599000.mp3"
+  },
+  {
+    "id": "1312692",
+    "title": "Chemistry has a weirder history than you think",
+    "img": "https://static.scientificamerican.com/dam/asset/64062b5d-51f6-4c27-8c81-8ac7f1a0c216/2612_SQ_WED_BOOK_CLUB.png?m=1797370866.329",
+    "url": "https://www.scientificamerican.com/podcast/episode/the-weird-and-wild-history-of-chemistry/",
+    "audio": "https://traffic.megaphone.fm/SAM6198575634.mp3"
+  },
+  {
+    "id": "1312685",
+    "title": "Measles crisis, climate warnings and surprisingly smart fish",
+    "img": "https://static.scientificamerican.com/dam/asset/1d958ed9-0ae2-45d1-a2ea-72d013f86082/2612_SQ_MON_DEC_14.png?m=1797012358.049",
+    "url": "https://www.scientificamerican.com/podcast/episode/unpacking-americas-measles-crisis-and-new-evidence-of-climates-health-toll/",
+    "audio": "https://traffic.megaphone.fm/SAM9751834151.mp3"
+  },
+  {
     "id": "1312674",
     "title": "Sci-fi author Zachary Mason uses short stories to imagine a future filled with artificial minds",
     "img": "https://static.scientificamerican.com/dam/asset/1b3c7095-82f9-4bf3-94b2-0f777749d125/2612_SQ_WED_FABRICATIONS-1.png?m=1796939606.039",
@@ -4936,6 +4957,9 @@ export const episodes = [
   }
 ];
 export const episodeIds = [
+  "1312703",
+  "1312692",
+  "1312685",
   "1312674",
   "1312662",
   "1312646",
