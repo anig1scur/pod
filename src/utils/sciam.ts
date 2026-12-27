@@ -1,5 +1,19 @@
 export const episodes = [
   {
+    "id": "1312732",
+    "title": "Holiday rituals are weird. Science says we need them",
+    "img": "https://static.scientificamerican.com/dam/asset/cf73b486-696e-47cd-b0b1-8131c41be439/2612_SQ_WED_WINTER_HOLIDAYS.png?m=1797372017.414",
+    "url": "https://www.scientificamerican.com/podcast/episode/why-holiday-traditions-make-us-happier-and-help-reduce-stress/",
+    "audio": "https://traffic.megaphone.fm/SAM4523248370.mp3"
+  },
+  {
+    "id": "1312715",
+    "title": "COVID keeps evolving, and concussion science gets a Home Alone twist",
+    "img": "https://static.scientificamerican.com/dam/asset/c2cdc65a-1946-4617-b2a9-df6e7afec149/2612_SQ_MON_DEC_21.png?m=1797620883.006",
+    "url": "https://www.scientificamerican.com/podcast/episode/new-covid-variant-home-alone-concussions-and-fun-science-history/",
+    "audio": "https://traffic.megaphone.fm/SAM9686720529.mp3"
+  },
+  {
     "id": "1312703",
     "title": "Does Elf on the Shelf normalize surveillance? Santa, smart toys and digital privacy",
     "img": "https://static.scientificamerican.com/dam/asset/4b12083d-3e9c-44f3-add8-5f3201388d48/2612_SQ_FRI_HOLIDAY_STATE-1.png?m=1797545066.377",
@@ -4957,6 +4971,8 @@ export const episodes = [
   }
 ];
 export const episodeIds = [
+  "1312732",
+  "1312715",
   "1312703",
   "1312692",
   "1312685",
