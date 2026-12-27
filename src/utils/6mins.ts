@@ -7,6 +7,13 @@ export const episodes = [
     "audio": "http://downloads.bbc.co.uk/learningenglish/features/6min/le_190613_6min_phone_embarrassing_download.mp3"
   },
   {
+    "id": "261224__what_makes_a_good_gift_",
+    "title": "What makes a good gift?",
+    "img": "https://ichef.bbci.co.uk/images/ic/1200xn/p0pvh0cp.jpg",
+    "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261224",
+    "audio": "https://downloads.bbc.co.uk/learningenglish/features/6min/261224_6_minute_english_what_makes_a_good_gift_download_.mp3"
+  },
+  {
     "id": "261217__how_to_enjoy_winter",
     "title": "How to enjoy winter",
     "img": "https://ichef.bbci.co.uk/images/ic/1200xn/p0przxbs.jpg",
@@ -4377,6 +4384,7 @@ export const episodes = [
 ];
 export const episodeIds = [
   "le_190613__phone_embarrassing",
+  "261224__what_makes_a_good_gift_",
   "261217__how_to_enjoy_winter",
   "261210__the_future_of_vietnams_coffee",
   "261203__is_ignoring_someone_ever_ok",
